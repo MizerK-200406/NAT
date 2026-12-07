@@ -5,8 +5,8 @@ import sys
 from argparse import Namespace
 from pathlib import Path
 
-import profile_worker as workload
 import profile_memory as probe
+import profile_worker as workload
 import pytest
 
 
