@@ -1,0 +1,23 @@
+[project]
+name = "nat"
+version = "0.1.0"
+description = "Trợ lý hỏi đáp trên tài liệu, chạy hoàn toàn local"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "docling==2.156.0",
+    "lancedb==0.42.1",
+]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["scripts", "src"]
+
+[tool.ruff]
+extend-exclude = ["data"]
+target-version = "py312"

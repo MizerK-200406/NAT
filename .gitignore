@@ -1,0 +1,12 @@
+/.venv/
+/.uv-cache/
+/.pytest_cache/
+/.ruff_cache/
+__pycache__/
+/data/
+.env
+.env.*
+*.token
+*.pem
+data/
+.env
